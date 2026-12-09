@@ -8,7 +8,11 @@ Les obstacles sont définis par leur piste, leur couloir, leur type et le moment
 
 ## Le dessin de la piste et les règles sont séparés
 
-React affiche la piste en SVG. Les règles suivent séparément le couloir de la luge, la hauteur du saut, les parts restantes et les points. Un rocher peut rapporter **50 points** si la luge est assez haut au moment de la rencontre. Un sapin ne peut pas être franchi en sautant : il faut changer de couloir. Les flèches et les boutons tactiles déclenchent les mêmes actions.
+React affiche la piste en SVG. Les règles suivent séparément le couloir de la luge, la hauteur du saut, les parts restantes et les points. Un rocher peut rapporter **50 points** si la luge est assez haut au moment de la rencontre. Un sapin ne peut pas être franchi en sautant : il faut changer de couloir. Les flèches, les boutons tactiles et les glissements sur la piste déclenchent les mêmes actions.
+
+## Un cadrage qui suit l’écran
+
+La piste est dessinée pour un cadre 3:2. Sur un téléphone en hauteur, au lieu d’étirer l’image, le jeu recalcule la zone visible du dessin : il révèle d’abord du ciel au-dessus des montagnes, puis rogne le décor sur les côtés sans jamais couper les trois couloirs. Sur un écran plus large, il rogne le haut du ciel. Les traits de vitesse s’allongent pour atteindre le bord de l’écran.
 
 ## Un record de piste n’est pas un record du parcours
 

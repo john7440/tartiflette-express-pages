@@ -21,10 +21,12 @@ Le parcours comprend **neuf pistes**. Tu pars avec **trois vies** et tu en perds
 ## Les commandes
 
 - **Clavier :** flèches gauche et droite pour changer de couloir, espace pour sauter, Échap pour mettre en pause ou reprendre.
-- **Écran tactile :** boutons **Gauche**, **Sauter** et **Droite** sous la piste. Le bouton de pause se trouve sur la piste.
-- **Son :** le bouton haut-parleur active ou coupe la musique et les bruitages.
+- **Écran tactile :** glisse sur la piste vers la gauche ou la droite pour changer de couloir, vers le haut pour sauter. Les flèches et le bouton **Sauter** sous la piste font la même chose. En paysage, les flèches passent sous le pouce gauche et **Sauter** sous le pouce droit.
+- **Son :** le bouton haut-parleur active ou coupe la musique et les bruitages. Sur téléphone et tablette, il se trouve dans le menu pause, avec le plein écran.
 
-<img src="docs/screenshots/commandes-mobile.png" alt="La piste sur téléphone et ses trois boutons tactiles : Gauche, Sauter et Droite" width="390" />
+Sur téléphone et tablette, la descente occupe tout l’écran. La piste n’est jamais déformée : sur un écran en hauteur, le ciel s’agrandit au-dessus des montagnes, et le chrono, les vies et les parts s’affichent dans ce ciel.
+
+<img src="docs/screenshots/commandes-mobile.png" alt="Une descente en portrait sur téléphone : chrono, vies et parts dans le ciel, flèches et bouton Sauter sous la piste" width="300" />
 
 Ce dépôt contient la **version jouable** du jeu, réalisée avec React, SVG et Vite et hébergée sur GitHub Pages. La [note de conception](docs/Conception.md) explique comment le jeu gère le chrono, les sauts et le parcours.
 
