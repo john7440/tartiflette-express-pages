@@ -2,7 +2,7 @@
 
 **Français** · [English](README.en.md)
 
-**[Jouer dans le navigateur](https://john7440.github.io/tartiflette-express-pages/)** · [Sous le capot](docs/Conception.md) · [Crédits musicaux](CREDITS.md)
+**[Jouer dans le navigateur](https://john7440.github.io/tartiflette-express-pages/)** · [Sous le capot](docs/Conception.md) · [Wiki](https://github.com/john7440/tartiflette-express-pages/wiki) · [Crédits musicaux](CREDITS.md)
 
 Une luge, six parts de tartiflette et trente secondes pour rejoindre le refuge. Dans ce jeu d’arcade, tu changes de couloir pour éviter les sapins et tu sautes par-dessus les rochers pour marquer des points.
 

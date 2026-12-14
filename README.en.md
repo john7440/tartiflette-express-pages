@@ -2,7 +2,7 @@
 
 [Français](README.md) · **English**
 
-**[Play in your browser](https://john7440.github.io/tartiflette-express-pages/)** · [Under the hood](docs/Conception.en.md) · [Music credits (in French)](CREDITS.md)
+**[Play in your browser](https://john7440.github.io/tartiflette-express-pages/)** · [Under the hood](docs/Conception.en.md) · [Wiki in English](https://github.com/john7440/tartiflette-express-pages/wiki/English) · [Music credits (in French)](CREDITS.md)
 
 One sled, six portions of tartiflette and thirty seconds to reach the Alpine refuge. In this arcade game, you change lanes to dodge fir trees and jump over rocks to earn points.
 
